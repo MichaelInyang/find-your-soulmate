@@ -1,4 +1,3 @@
-
 /* general */
 
 :root {
@@ -570,23 +569,40 @@ section>p {
         font-size: 27px;
     }
 
-    div.me {
+    ul {
+        display: flex;
+        flex-direction: row;
+
+    }
+}
+
+/* landing-page-second-part */
+div.me {
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 100%;
+}
+div.me > div {
+    padding: 30px;
+}
+
+     h2.mi{
+                font-family: Tahoma;
+                font-weight: bold;
+                color:blueviolet;
+            }
+            p.my{
+                color:rgb(0, 0, 15);
+            }
+/* End of landing-page-second-part */
+div.mo {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
         align-items: flex-start;
         gap: 20px;
-        width: 100%;
-        padding: 15px;
-
-    }
-
-   ul  {
-        display: flex;
-        flex-direction: row;
-
-    }  
 }
+
 
 div.language-dropdown {
     display: none;
