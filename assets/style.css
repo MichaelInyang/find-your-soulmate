@@ -41,12 +41,6 @@ header {
     border-bottom: 1px red solid;
 }
 
-p {
-    display: flex;
-    flex-direction: column-reverse;
-    background-color: 1px rgb(240, 72, 100) solid;
-}
-
 button {
     background-color: rgba(224, 157, 164, 0.568);
     border: none;
@@ -360,6 +354,85 @@ div.language-dropdown {
 li.language-button:hover div {
     display: block;
 }
+
+
+/*profile-section*/
+div.profile {
+    margin: 10vh auto;
+}
+
+div.profile-section {
+    margin: 20px 0;
+}
+
+div.profile-section:nth-child(2) > div:first-child p {
+    font-size: 1.5rem;
+}
+/* div.profile-section:nth-child(2) > div:first-child h3:hover {
+    color: red;
+
+} */
+
+div.profile-section:nth-child(2) > div {
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    gap: 15px;
+}
+div.profile-section:nth-child(2) > div:nth-child(2) img {
+    height: 100%;
+    width: auto;
+}
+div.profile-hover {
+    display: none;
+    width:fit-content;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 5px;
+    font-size: smaller;
+    border-radius: 5px; 
+} 
+
+div.interest-section span {
+    border-width: 1px;
+    border-color: var(--text-color);
+    border-style: solid ;
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin-right: 5px;
+}
+div.interest-section div {
+    margin-top: 15px;
+}
+div.profile-section:first-child {
+    text-align: center;  
+}
+
+div.profile-section:first-child img {
+    width: 188px;
+    height: 188px;
+    object-fit: cover;
+    border-radius: 94px;
+}
+@media screen and (orientation: landscape) and (min-width: 425px) {
+    div.profile {
+        width: 90vw;
+       
+    }
+}
+@media screen and (orientation: landscape) and (min-width: 768px) {
+    div.profile {
+        width: 60vw;
+      
+    }
+}
+@media screen and (orientation: landscape) and (min-width: 1024px) {
+    div.profile {
+        width: 40vw;
+     
+    }
+}
+/* end of profile-section*/
     
 footer{
         background-color:rgb(204, 49,49) ;
