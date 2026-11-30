@@ -35,272 +35,11 @@ h4 {
 
 
 
-header {
+
+p {
     display: flex;
-    flex-direction: row;
-    border-bottom: 1px red solid;
-}
-
-div.design {
-        font-family: sans-serif;
-        font-style: normal;
-        font-weight: lighter;
-        text-decoration: #8e2458;
-        display: inline-block;
-        flex-direction: column-reverse;
-        margin: 10 px;
-        padding: 20 px;
-    }
-
-button {
-    background-color: rgb(15, 140, 75);
-    border: none;
-    color: white;
-    padding: 10px 20px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: medium;
-    cursor: pointer;
-
-}
-
-ul {
-    display: flex;
-    flex-direction: row;
-
-}
-
-ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    ;
-    height: 90px;
-    text-decoration: none;
-    border: 1px red solid;
-}
-
-li a:hover {
-    color: rgb(140, 15, 27);
-}
-
-h2 {
-    font-weight: lighter;
-}
-
-div {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-/* Card Grid */
-.card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px;
-
-    margin: auto;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
-    line-height: 1.6;
-}
-
-
-header {
-    background-color: #8e2458;
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-header h1 {
-    font-size: 35px;
-    margin-bottom: 8px;
-}
-
-
-nav {
-    background-color: #42152e;
-    text-align: center;
-    padding: 15px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #ffb6d5;
-}
-
-
-section {
-    padding: 45px 8%;
-}
-
-section h2 {
-    color: #8e2458;
-    text-align: center;
-    margin-bottom: 15px;
-    font-size: 30px;
-}
-
-section>p {
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-
-.contact-container {
-    display: flex;
-    gap: 30px;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-top: 30px;
-}
-
-.contact-info,
-.contact-form {
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    flex: 1;
-    min-width: 260px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-.contact-info h3,
-.contact-form h3 {
-    color: #8e2458;
-    margin-bottom: 10px;
-}
-
-.contact-info p {
-    margin-bottom: 15px;
-}
-
-.contact-info a {
-    display: inline-block;
-    background-color: #8e2458;
-    color: white;
-    padding: 10px 15px;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
-
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 15px;
-    font-family: Arial, sans-serif;
-}
-
-.contact-form button {
-    padding: 12px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.contact-form button:hover {
-    background-color: #42152e;
-}
-
-
-#faq {
-    background-color: #fff0f6;
-}
-
-.faq-container {
-    max-width: 850px;
-    margin: auto;
-}
-
-.faq-container details {
-    background-color: white;
-    padding: 18px;
-    margin: 15px 0;
-    border-radius: 7px;
-    border-left: 4px solid #8e2458;
-}
-
-.faq-container summary {
-    color: #8e2458;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.faq-container de {
-    padding: 25px;
-}
-
-
-@media (max-width: 600px) {
-
-    nav a {
-        display: inline-block;
-        margin: 7px;
-    }
-
-    .contact-container {
-        flex-direction: column;
-    }
-
-    section {
-        padding: 30px 5%;
-    }
-
-    header h1 {
-        font-size: 27px;
-    }
-
-    div.me {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: flex-start;
-        gap: 20px;
-        width: 100%;
-        padding: 15px;
-
-    }
-
-
-    ul {
-        display: flex;
-        flex-direction: row;
-
-    }
-}header {
-    font-family: Calibri;
-    display: flex;
-    flex-direction: row;
-    border-bottom: 1px red solid;
+    flex-direction: column-reverse;
+    background-color: 1px rgb(240, 72, 100) solid;
 }
 
 button {
@@ -327,7 +66,7 @@ ul {
     margin: 0;
     padding: 0;
     ;
-    height: 90px;
+    
     text-decoration: none;
     
 }
@@ -349,15 +88,19 @@ h2 {
  font-family: Exile;
 }
 
-
+/* start of header */
 header {
     background-color: rgb(204, 49, 49);
     color: white;
     text-align: center;
-    padding: 30px;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px red solid;
 }
+/* end of header */
 
 header h1 {
     font-size: 35px;
@@ -495,16 +238,15 @@ section>p {
     overflow: hidden;
 }
 
-/* ALL PROFILE PICTURES */
 .profile-link img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
     display: block;
-
 }
 
+/* CARD CONTAINER */
 .card-container {
     display: flex;
     flex-direction: row;
@@ -512,31 +254,33 @@ section>p {
     gap: 20px;
     overflow-x: auto;
     padding: 15px;
+    align-items: stretch;
 }
 
+/* INDIVIDUAL CARDS */
 .card {
     width: 230px;
     min-width: 230px;
     flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
 }
 
-.profile-link {
-    display: block;
-    width: 100%;
-    height: 260px;
-    overflow: hidden;
-}
-
-
+/* CARD INFORMATION */
 .card-info {
     padding: 15px;
     background: white;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
 }
 
+/* CARD BUTTONS */
 .card-buttons {
     display: flex;
     gap: 12px;
-    margin-top: 15px;
+    margin-top: auto;
+    padding-top: 15px;
 }
 
 .card-buttons button {
@@ -545,9 +289,9 @@ section>p {
     border: none;
     border-radius: 20px;
     cursor: pointer;
-
 }
-/* end of explore css  */
+
+/* END OF EXPLORE   */
 
 
 @media (max-width: 600px) {
@@ -569,86 +313,76 @@ section>p {
         font-size: 27px;
     }
 
-    ul {
-        display: flex;
-        flex-direction: row;
-
-    }
-}
-
-/* landing-page-second-part */
-div.me {
-    display: grid;
-    grid-template-columns: auto auto;
-    width: 100%;
-}
-div.me > div {
-    padding: 30px;
-}
-
-     h2.mi{
-                font-family: Tahoma;
-                font-weight: bold;
-                color:blueviolet;
-            }
-            p.my{
-                color:rgb(0, 0, 15);
-            }
-/* End of landing-page-second-part */
-div.mo {
+    div.me {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
         align-items: flex-start;
         gap: 20px;
-}
+        width: 100%;
+        padding: 15px;
 
+    }
+
+   ul  {
+        display: flex;
+        flex-direction: row;
+
+    }  
+}
 
 div.language-dropdown {
     display: none;
 }
 
-
-
 li.language-button:hover div {
     display: block;
 }
-<<<<<<< HEAD
-    /* start of footer*/
-footer{
-        background-color:rgb(204, 49,49) ;
-        color: white;
-        text-align:center;
-        padding:28px
-    }
-=======
+    /* begin of footer*/
+footer {
+    background-color: rgb(204, 49, 49);
+    color: white;
+    text-align: center;
+    padding: 30px;
+ }
 
-/*profile-section*/
-div.profile-section:nth-child(2) > div {
+ .footer-sections {
     display: flex;
-    flex-direction: row;
-    width: 13%;
-}
-div.profile-section:nth-child(2) > div > * {
-    flex: 1;
-}
-@media screen and (orientation: landscape) and (min-width: 425px) {
-    div.profile {
-        width: 90vw;
-        margin: auto;
-    }
-}
-@media screen and (orientation: landscape) and (min-width: 768px) {
-    div.profile {
-        width: 60vw;
-        margin: auto;
-    }
-}
-@media screen and (orientation: landscape) and (min-width: 1024px) {
-    div.profile {
-        width: 40vw;
-        margin: auto;
-    }
-/*end of profile-section*/
-}
->>>>>>> origin/feat/profile
+    justify-content: center;
+    gap: 150px;
+    margin-top: 20px;
+ }
+
+ .social,
+ .legal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .footer-sections h3 {
+    margin-bottom: 10px;
+ }
+
+ .footer-sections a {
+    display: block;
+    color: white;
+    margin: 5px 0;
+    text-decoration: none;
+ }
+
+ footer p {
+    margin-top: 30px;
+ }
+ footer p {
+    text-align: right;
+    margin-right: 50px;
+ }
+ footer h2{
+ text-align:left;
+ margin-left:10px;
+ }
+
+    /*end of footer*/
+
+    
