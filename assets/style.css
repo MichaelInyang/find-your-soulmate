@@ -347,6 +347,10 @@ div.profile-section {
 div.profile-section:nth-child(2) > div:first-child p {
     font-size: 1.5rem;
 }
+/* div.profile-section:nth-child(2) > div:first-child h3:hover {
+    color: red;
+
+} */
 
 div.profile-section:nth-child(2) > div {
     display: flex;
@@ -358,6 +362,15 @@ div.profile-section:nth-child(2) > div:nth-child(2) img {
     height: 100%;
     width: auto;
 }
+div.profile-hover {
+    display: none;
+    width:fit-content;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 5px;
+    font-size: smaller;
+    border-radius: 5px; 
+} 
 
 div.interest-section span {
     border-width: 1px;
