@@ -81,10 +81,12 @@ h2 {
     flex-direction: row;
     gap: 20px;
 }
+
 .logo-title {
     font-family: Exile;
-}
+     
 
+}
 
 * {
     margin: 0;
@@ -153,7 +155,7 @@ section>p {
 }
 
 
-/*contact us 
+/*contact us  */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -162,7 +164,7 @@ section>p {
 }
 
 .body {
-  background-color:white background ;
+  background-color:white ;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -189,7 +191,7 @@ section>p {
 }
 
 .form-section h2 {
-  color: #e65100; /* Warm orange heading */
+  color: #e65100; 
   font-size: 28px;
   font-weight: 500;
   margin-bottom: 25px;
@@ -213,7 +215,7 @@ form {
 input, textarea {
   width: 100%;
   padding: 12px 15px;
-  background-color: #e0e0e0; /* Light gray inputs */
+  background-color: #e0e0e0; 
   border: none;
   border-radius: 3px;
   font-size: 14px;
@@ -233,7 +235,7 @@ textarea {
 button {
   width: 100px;
   padding: 10px 0;
-  background-color: #d84315; /* Orange-red submit button */
+  background-color: #d84315; 
   color: #ffffff;
   border: none;
   border-radius: 3px;
@@ -271,7 +273,8 @@ button:hover {
   }
 }
 
-* {
+/* FAQ */
+* {  
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -531,8 +534,8 @@ body {
 
 
     
-      faq{
-  /* Warm mustard/ochre background matching the screenshot */
+  faq{
+  
   background-color: white; 
   display: flex;
   justify-content: center;
