@@ -348,23 +348,6 @@ h2 {
 }
 .logo-title {
  font-family: Exile;
-<<<<<<< HEAD
-}
-
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
-    line-height: 1.6;
-=======
->>>>>>> origin/feat/explore
 }
 
 
@@ -612,7 +595,7 @@ div.language-dropdown {
 li.language-button:hover div {
     display: block;
 }
-<<<<<<< HEAD
+
 
 /*profile-section*/
 div.profile-section:nth-child(2) > div {
@@ -640,9 +623,8 @@ div.profile-section:nth-child(2) > div > * {
         width: 40vw;
         margin: auto;
     }
-    }
+}
 /* end of profile-section*/
-=======
     
 footer{
         background-color:rgb(204, 49,49) ;
@@ -650,4 +632,3 @@ footer{
         text-align:center;
         padding:28px
     }
->>>>>>> origin/feat/explore
