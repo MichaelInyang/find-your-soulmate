@@ -38,6 +38,10 @@ h4 {
 header {
     display: flex;
     flex-direction: row;
+<<<<<<< HEAD
+=======
+    border-bottom: 1px red solid;
+>>>>>>> origin/feat/landing-page-second-part
 }
 
 button {
@@ -306,12 +310,44 @@ section>p {
         font-size: 27px;
     }
 
-    div.me {
+    ul {
+        display: flex;
+        flex-direction: row;
+
+    }
+}
+
+/* landing-page-second-part */
+div.me {
+    background-image: url("images (5).jpg");
+    background-repeat: none;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 100%;
+}
+div.me > div {
+    padding: 30px;
+}
+
+     h3.mi{
+                font-family: Tahoma;
+                font-weight: bold;
+                color:blueviolet;
+            }
+            p.my{
+                color:rgb(0, 0, 15);
+            }
+/* End of landing-page-second-part */
+div.mo {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
         align-items: flex-start;
         gap: 20px;
+<<<<<<< HEAD
         width: 100%;
         padding: 15px;
 
@@ -323,6 +359,8 @@ section>p {
     }
 
 
+=======
+>>>>>>> origin/feat/landing-page-second-part
 }
 
 
@@ -335,6 +373,7 @@ li.language-button:hover div {
 }
 
 
+<<<<<<< HEAD
 /* login page */
 .account-center-container form {
     display: flex;
@@ -374,6 +413,8 @@ li.language-button:hover div {
 
 /* end login page */
 
+=======
+>>>>>>> origin/feat/landing-page-second-part
 /*profile-section*/
 div.profile {
     margin: 10vh auto;
