@@ -4,3 +4,6 @@ var profileHover = document.querySelector("div.profile-hover")
 userName.addEventListener("mouseover", (event) => {
     profileHover.style.display = "block"
 })
+userName.addEventListener("mouseout", (event) => {
+    profileHover.style.display = "none"
+})
