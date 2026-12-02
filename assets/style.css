@@ -35,9 +35,11 @@ h4 {
 
 
 
-header {
+
+p {
     display: flex;
-    flex-direction: row;
+    flex-direction: column-reverse;
+    background-color: 1px rgb(240, 72, 100) solid;
 }
 
 button {
@@ -64,7 +66,7 @@ ul {
     margin: 0;
     padding: 0;
     ;
-    height: 90px;
+    
     text-decoration: none;
     
 }
@@ -83,18 +85,22 @@ h2 {
     gap: 20px;
 }
 .logo-title {
-    font-family: Exile;
+ font-family: Exile;
 }
 
-
+/* start of header */
 header {
     background-color: rgb(204, 49, 49);
     color: white;
     text-align: center;
-    padding: 30px;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px red solid;
 }
+/* end of header */
 
 header h1 {
     font-size: 35px;
@@ -232,16 +238,15 @@ section>p {
     overflow: hidden;
 }
 
-/* ALL PROFILE PICTURES */
 .profile-link img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
     display: block;
-
 }
 
+/* CARD CONTAINER */
 .card-container {
     display: flex;
     flex-direction: row;
@@ -249,31 +254,33 @@ section>p {
     gap: 20px;
     overflow-x: auto;
     padding: 15px;
+    align-items: stretch;
 }
 
+/* INDIVIDUAL CARDS */
 .card {
     width: 230px;
     min-width: 230px;
     flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
 }
 
-.profile-link {
-    display: block;
-    width: 100%;
-    height: 260px;
-    overflow: hidden;
-}
-
-
+/* CARD INFORMATION */
 .card-info {
     padding: 15px;
     background: white;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
 }
 
+/* CARD BUTTONS */
 .card-buttons {
     display: flex;
     gap: 12px;
-    margin-top: 15px;
+    margin-top: auto;
+    padding-top: 15px;
 }
 
 .card-buttons button {
@@ -282,9 +289,9 @@ section>p {
     border: none;
     border-radius: 20px;
     cursor: pointer;
-
 }
-/* end of explore css  */
+
+/* END OF EXPLORE   */
 
 
 @media (max-width: 600px) {
@@ -320,11 +327,9 @@ section>p {
    ul  {
         display: flex;
         flex-direction: row;
-    }
 
-
+    }  
 }
-
 
 div.language-dropdown {
     display: none;
@@ -333,124 +338,6 @@ div.language-dropdown {
 li.language-button:hover div {
     display: block;
 }
-
-
-/* login page */
-.account-center-container form {
-    display: flex;
-    flex-direction: column;
-    border-radius: 20px;
-    align-items:center;
-    min-width: 90vw;
-    max-width: 90vw;
-    margin: 4rem auto;
-    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
-}
-#login-button {
-    width:100%;
-    height:10%;
-    
-}
-#create-account-button {
-    width:100%;
-    height:10%;
-}
-.account-center-container form input:is([type="text"], [type="email"], [type="password"]){
-    border-radius: 10px;
-    outline: none;
-    height: 1rem;
-}
-.account-center-container form input:is([type="text"], [type="email"], [type="password"]):focus{
-    outline: none;
-    border-bottom: 2px solid var(--primary-color);
-}
-@media screen and (orientation: landscape) {
-    .account-center-container form {
-        min-width: 40vw;
-        max-width: 60vw;
-        
-    }
-}
-
-/* end login page */
-
-/*profile-section*/
-div.profile {
-    margin: 10vh auto;
-}
-
-div.profile-section {
-    margin: 20px 0;
-}
-
-div.profile-section:nth-child(2) > div:first-child p {
-    font-size: 1.5rem;
-}
-/* div.profile-section:nth-child(2) > div:first-child h3:hover {
-    color: red;
-
-} */
-
-div.profile-section:nth-child(2) > div {
-    display: flex;
-    flex-direction: row;
-    justify-content:flex-start;
-    gap: 15px;
-}
-div.profile-section:nth-child(2) > div:nth-child(2) img {
-    height: 100%;
-    width: auto;
-}
-div.profile-hover {
-    display: none;
-    width:fit-content;
-    background-color: var(--secondary-color);
-    color: white;
-    padding: 5px;
-    font-size: smaller;
-    border-radius: 5px; 
-} 
-
-div.interest-section span {
-    border-width: 1px;
-    border-color: var(--text-color);
-    border-style: solid ;
-    border-radius: 20px;
-    padding: 10px 15px;
-    margin-right: 5px;
-}
-div.interest-section div {
-    margin-top: 15px;
-}
-div.profile-section:first-child {
-    text-align: center;  
-}
-
-div.profile-section:first-child img {
-    width: 188px;
-    height: 188px;
-    object-fit: cover;
-    border-radius: 94px;
-}
-@media screen and (orientation: landscape) and (min-width: 425px) {
-    div.profile {
-        width: 90vw;
-       
-    }
-}
-@media screen and (orientation: landscape) and (min-width: 768px) {
-    div.profile {
-        width: 60vw;
-      
-    }
-}
-@media screen and (orientation: landscape) and (min-width: 1024px) {
-    div.profile {
-        width: 40vw;
-     
-    }
-}
-/* end of profile-section*/
     
 footer{
         background-color:rgb(204, 49,49) ;

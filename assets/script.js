@@ -19,7 +19,7 @@ for (let profileSection of profileSections) {
         if (child.tagName == "DIV") {
             for (let childOfDiv of child.children) {
                 if (childOfDiv.tagName == "H3") {
-                    childOfDiv.innerText = "<your-own-name>"
+                    childOfDiv.innerText = "Lee"
                 }
             }
         }
