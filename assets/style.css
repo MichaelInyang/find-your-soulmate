@@ -315,7 +315,7 @@ section>p {
 
 /* landing-page-second-part */
 div.me {
-    background-image: url("images (5).jpg");
+    background-image: url("Find Your Soulmate Romance Graphic.png");
     background-repeat: none;
     background-size: cover;
     background-position: center;
@@ -331,10 +331,10 @@ div.me > div {
      h3.mi{
                 font-family: Tahoma;
                 font-weight: bold;
-                color:blueviolet;
+                color:#555;
             }
             p.my{
-                color:rgb(0, 0, 15);
+                color:#333;
             }
 /* End of landing-page-second-part */
 div.mo {
