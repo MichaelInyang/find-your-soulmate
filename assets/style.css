@@ -292,30 +292,6 @@ body {
   height: 76px;
 }
 
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: #0f172a;
-  font-weight: 700;
-  font-size: 0.9rem;
-  letter-spacing: 0.5px;
-}
-
-.logo-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  border: 2px solid #0284c7;
-  border-radius: 50%;
-  color: #0284c7;
-  font-weight: 700;
-  font-size: 0.85rem;
-}
-
 .nav-links {
   display: flex;
   gap: 28px;
@@ -329,56 +305,6 @@ body {
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
-  color: #0284c7;
-  font-weight: 600;
-}
-
-.btn-primary {
-  background-color: #1d70b8;
-  color: #ffffff;
-  text-decoration: none;
-  padding: 10px 20px;
-  border-radius: 6px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  transition: background-color 0.2s ease;
-}
-
-.btn-primary:hover {
-  background-color: #155a96;
-}
-
-/* Hero Banner */
-.hero {
-  position: relative;
-  background-image: url('https://unsplash.com');
-  background-size: cover;
-  background-position: center;
-  height: 260px;
-  display: flex;
-  align-items: center;
-  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
-}
-
-.hero-content {
-  position: relative;
-  z-index: 1;
-  color: #ffffff;
-  width: 100%;
-}
-
-.hero-content h1 {
-  font-size: 2.25rem;
-  font-weight: 700;
-  margin-bottom: 8px;
-}
-
-.breadcrumb {
-  font-size: 0.875rem;
-  color: #e0f2fe;
-}
 
 /* FAQ Section */
 .faq-section {
@@ -390,23 +316,15 @@ body {
 }
 
 
-.eyebrow {
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  color: #334155;
-  text-transform: uppercase;
-  margin-bottom: 6px;
-}
 
-/* Collapsible Accordion */
+
+/* Collapsible According */
 .accordion-item {
   border-bottom: 1px solid #cbd5e1;
   padding: 20px 0;
 }
 
-.accordion-title {
+.according-title {
   list-style: none;
   display: flex;
   justify-content: space-between;
@@ -422,42 +340,7 @@ body {
   display: none;
 }
 
-.chevron {
-  width: 8px;
-  height: 8px;
-  border-right: 2px solid #475569;
-  border-bottom: 2px solid #475569;
-  transform: rotate(45deg);
-  transition: transform 0.25s ease;
-  margin-left: 16px;
-  flex-shrink: 0;
-}
 
-.accordion-item[open] .chevron {
-  transform: rotate(-135deg);
-}
-
-.accordion-content {
-  margin-top: 14px;
-  color: #64748b;
-  font-size: 0.925rem;
-  line-height: 1.65;
-  padding-right: 28px;
-}
-
-/* Bottom CTA Section */
-.cta-section {
-  background-color:white;
-  padding: 64px 0 0;
-  overflow: hidden;
-}
-
-.cta-container {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  align-items: center;
-  gap: 40px;
-}
 
 .cta-text {
   padding-bottom: 64px;
@@ -473,20 +356,7 @@ body {
   color: #1e293b;
 }
 
-.cta-text h2 {
-  font-size: 2.5rem;
-  font-weight: 700;
-  line-height: 1.18;
-  margin-bottom: 16px;
-  color: #0f172a;
-}
 
-.cta-subtitle {
-  font-size: 0.95rem;
-  color: #1e293b;
-  max-width: 440px;
-  margin-bottom: 28px;
-}
 
 .contact-info {
   display: flex;
@@ -509,14 +379,9 @@ body {
   color: #1d4ed8;
   text-decoration: none;
   margin-top: 2px;
-}
-
-.phone-number:hover {
-  text-decoration: underline;
-}
+}  
 
 
-    
   faq{
   
   background-color: white; 
@@ -532,12 +397,7 @@ body {
   padding: 20px;
 }
 
-.blob-composition {
-  width: 100%;
-  height: auto;
-  display: block;
-  overflow: visible;
-}
+
 /* begin of footer*/
 footer {
     background-color: rgb(204, 49, 49);
