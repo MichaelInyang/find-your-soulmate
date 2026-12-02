@@ -2,6 +2,7 @@
 :root {
     --primary-color: rgb(204, 49, 49);
     --secondary-color: #8e2458;
+    --inverse-secondary-color: #71dba7;
     --text-color: #333;
     --h3-color: #555;
 }
@@ -336,10 +337,160 @@ section>p {
     }  
 }
 
+
+
+/* begin of footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px;
+}
+footer > * {
+    margin-top: 20px;
+}
+footer > h3 {
+    font-weight: normal;
+    color: white;
+}
+.footer-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    gap: 40px;
+}
+.footer-section h4 {
+    margin-bottom: 10px;
+    color: var(--inverse-secondary-color);
+}
+.footer-section a {
+    display: block;
+    color: white;
+    margin: 5px 0;
+    text-decoration: none;
+}
+footer p {
+    margin-top: 30px;
+    text-align: right;
+    margin-right: 50px;
+}
+/*end of footer*/
+
+
+
+/* login page */
+.account-center-container form {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    align-items:center;
+    min-width: 90vw;
+    max-width: 90vw;
+    margin: 4rem auto;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#login-button {
+    width:100%;
+    height:10%;
     
-footer{
-        background-color:rgb(204, 49,49) ;
-        color: white;
-        text-align:center;
-        padding:28px
+}
+#create-account-button {
+    width:100%;
+    height:10%;
+}
+.account-center-container form input:is([type="text"], [type="email"], [type="password"]){
+    border-radius: 10px;
+    outline: none;
+    height: 1rem;
+}
+.account-center-container form input:is([type="text"], [type="email"], [type="password"]):focus{
+    outline: none;
+    border-bottom: 2px solid var(--primary-color);
+}
+@media screen and (orientation: landscape) {
+    .account-center-container form {
+        min-width: 40vw;
+        max-width: 60vw;
+        
     }
+}
+
+/* end login page */
+
+/*profile-section*/
+div.profile {
+    margin: 10vh auto;
+}
+
+div.profile-section {
+    margin: 20px 0;
+}
+
+div.profile-section:nth-child(2) > div:first-child p {
+    font-size: 1.5rem;
+}
+/* div.profile-section:nth-child(2) > div:first-child h3:hover {
+    color: red;
+
+} */
+
+div.profile-section:nth-child(2) > div {
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    gap: 15px;
+}
+div.profile-section:nth-child(2) > div:nth-child(2) img {
+    height: 100%;
+    width: auto;
+}
+div.profile-hover {
+    display: none;
+    width:fit-content;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 5px;
+    font-size: smaller;
+    border-radius: 5px; 
+} 
+
+div.interest-section span {
+    border-width: 1px;
+    border-color: var(--text-color);
+    border-style: solid ;
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin-right: 5px;
+}
+div.interest-section div {
+    margin-top: 15px;
+}
+div.profile-section:first-child {
+    text-align: center;  
+}
+
+div.profile-section:first-child img {
+    width: 188px;
+    height: 188px;
+    object-fit: cover;
+    border-radius: 94px;
+}
+@media screen and (orientation: landscape) and (min-width: 425px) {
+    div.profile {
+        width: 90vw;
+       
+    }
+}
+@media screen and (orientation: landscape) and (min-width: 768px) {
+    div.profile {
+        width: 60vw;
+      
+    }
+}
+@media screen and (orientation: landscape) and (min-width: 1024px) {
+    div.profile {
+        width: 40vw;
+     
+    }
+}
+/* end of profile-section*/
+    
